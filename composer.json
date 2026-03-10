@@ -1,0 +1,40 @@
+{
+    "name": "psc-acme/transformer-user",
+    "description": "Package transformer-user for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\TransformerUser\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "league/flysystem": "^3.0",
+        "symfony/process": "^7.0",
+        "brick/date-time": "^0.7.1",
+        "symfony/yaml": "^7.0"
+    },
+    "require-dev": {
+        "infection/infection": "^0.27",
+        "phpstan/phpstan-symfony": "^1.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
